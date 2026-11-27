@@ -324,6 +324,9 @@ FEATURES = [
             "250 m report dirty water inside 72 hours, every enrolled home in the ring is "
             "warned in Hindi, and only the residents can close the case."
         ),
+        # Aryan, 27 Nov: the console's own address (CloudFront in front of the Function URL).
+        # Shows the recorded demo run; the demo controls need a token, so visitors only watch.
+        "live": {"label": "Live console", "href": "https://teesri-shikayat.aryangorde.com"},
         "video": "teesri-shikayat",
         "video_caption": "The demo console, recorded: the third report lands and the ring "
                          "is drawn. Simulated homes. Map © OpenStreetMap contributors.",

@@ -131,6 +131,7 @@ RESULTS = [
         ),
         "links": [
             {"label": "Read the feature", "href": "/teesri-shikayat/"},
+            {"label": "Live console", "href": "https://teesri-shikayat.aryangorde.com"},
             {"label": "Demo video", "href": "https://youtu.be/L0UteWpltyw"},
         ],
         # Crops of the organisers' runner-ups graphic: its header and Aryan's own

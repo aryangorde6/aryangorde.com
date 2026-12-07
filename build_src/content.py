@@ -92,7 +92,7 @@ ABOUT = {
     ],
     "spec": [
         ("Studying",  "B.Tech, Computer Engineering, SPIT (2027)"),
-        ("Latest",    "CareCircle, Nov 2026"),
+        ("Latest",    "Fade Line, Nov 2026"),
         ("Learning",  "Distributed systems"),
         ("Based in",  "Mumbai"),
     ],
@@ -101,7 +101,7 @@ ABOUT = {
 # Figures on the about spread. build.py fails if a figure with a `check` key
 # drifts from what it counts.
 FIGURES = [
-    {"value": 10, "suffix": "", "label": "builds shipped in 2026", "check": "changelog_2026"},
+    {"value": 11, "suffix": "", "label": "builds shipped in 2026", "check": "changelog_2026"},
     {"value": 2, "suffix": "",  "label": "hackathon prizes, solo", "check": "results"},
     {"value": 5, "suffix": "",  "label": "certifications",          "check": "certifications"},
     {"value": 3, "suffix": "+", "label": "years on Python"},
@@ -241,6 +241,9 @@ UPSTREAM = [
 # Every other hackathon entered in 2026, newest first. Outcome says only what is
 # known: "Submitted" means submitted, nothing more is claimed.
 ENTRIES = [
+    {"when": "Nov 2026", "event": "Configure 2026", "organizer": "Zeliot × Bosch MPS",
+     "build": "Fade Line", "what": "brake-heat warnings for trucks coming down a ghat",
+     "outcome": "7th of 275+"},
     {"when": "Nov 2026", "event": "Catalyst Solo AI Hackathon", "organizer": "Makers Need More × PromptWars",
      "build": "CareCircle", "what": "a shared care book where missed doses climb from the elder to the family",
      "outcome": "Round 1: 35th of 1,225"},
@@ -582,8 +585,22 @@ FEATURES = [
 # `href` (optional) links to the build's feature page or its prize.
 
 CHANGELOG = [
+    {"period": "Nov 2026", "name": "Fade Line",
+     "context": "Configure 2026 · Zeliot × Bosch MPS · solo", "prize": "Rank 7 of 275+",
+     "detail": "A live brake-heat budget for heavy trucks coming down a ghat, built in 48 hours. "
+               "It reads the AIS-140 tracker packets trucks already send, keeps each truck's brake "
+               "temperature through the descent, and warns the fleet desk and the traffic police "
+               "with a safe speed before the brakes fade. Seven stages run on Condense's Kafka "
+               "pipelines; a packet becomes a brake state in about 7 ms, and a stage killed "
+               "mid-descent rebuilds its heat from the stream without repeating an alert. The "
+               "trucks are simulated. Ranked 7th of 275+ entries.",
+     "tech": ["Condense", "Kafka", "Node.js", "Cloud Run", "Server-Sent Events"],
+     "links": [{"label": "Try it live", "href": "https://fade-line-641776536530.asia-south1.run.app"},
+               {"label": "Demo video", "href": "https://youtu.be/uGHf_-6FHTI"},
+               {"label": "Source", "href": "https://github.com/aryangorde6/fade-line"}]},
+
     {"period": "Nov 2026", "name": "CareCircle",
-     "context": "Catalyst Solo AI Hackathon · Makers Need More × PromptWars · solo",
+     "context": "Catalyst Solo AI Hackathon · Makers Need More × PromptWars · solo", "prize": "Rank 35 of 1,225",
      "detail": "A care book shared by an elder, their caretakers and family, built in 7 hours. "
                "Each person has their own passcode and only the elder decides who sees what. "
                "Doses are stamped like a bank passbook, a missed one emails the caretakers at "

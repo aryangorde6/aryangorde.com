@@ -1620,6 +1620,11 @@ html:not(.js) .nav {
       </thead>
       <tbody>        <tr>
           <td class="ent-when">Nov 2026</td>
+          <td class="ent-event"><b>Agentware 2026</b><span>Hackathon Raptors</span></td>
+          <td class="ent-build"><b>Holdfast</b>: books interview holds from email and recovers a save that timed out</td>
+          <td class="ent-out">Finalist · 49th of 519</td>
+        </tr>        <tr>
+          <td class="ent-when">Nov 2026</td>
           <td class="ent-event"><b>Configure 2026</b><span>Zeliot × Bosch MPS</span></td>
           <td class="ent-build"><b>Fade Line</b>: brake-heat warnings for trucks coming down a ghat</td>
           <td class="ent-out">7th of 275+</td>
@@ -1674,10 +1679,10 @@ html:not(.js) .nav {
 
     <div class="about">
       <p class="about-lede">Server-side by preference, full-stack by necessity.</p>
-      <div class="about-body">        <p>I'm a computer engineering student who wandered onto the server side and never left. The work I like has a correct answer buried in it somewhere: a warning that has to quote what the caller actually said, a tripwire that fires on the third complaint and not the second, a chain of citations whose risk has to add up.</p>        <p>Most of what I ship is Python, event-driven on AWS more often than not, with a small, sharp frontend on top. I'd rather spend the afternoon on the evaluation than the hover state. (This site is what happens when I get to do both.)</p>        <dl class="facts facts-dark">          <div><dt>Studying</dt><dd>B.Tech, Computer Engineering, SPIT (2027)</dd></div>          <div><dt>Latest</dt><dd>Fade Line, Nov 2026</dd></div>          <div><dt>Learning</dt><dd>Distributed systems</dd></div>          <div><dt>Based in</dt><dd>Mumbai</dd></div>        </dl>
+      <div class="about-body">        <p>I'm a computer engineering student who wandered onto the server side and never left. The work I like has a correct answer buried in it somewhere: a warning that has to quote what the caller actually said, a tripwire that fires on the third complaint and not the second, a chain of citations whose risk has to add up.</p>        <p>Most of what I ship is Python, event-driven on AWS more often than not, with a small, sharp frontend on top. I'd rather spend the afternoon on the evaluation than the hover state. (This site is what happens when I get to do both.)</p>        <dl class="facts facts-dark">          <div><dt>Studying</dt><dd>B.Tech, Computer Engineering, SPIT (2027)</dd></div>          <div><dt>Latest</dt><dd>Holdfast, Nov 2026</dd></div>          <div><dt>Learning</dt><dd>Distributed systems</dd></div>          <div><dt>Based in</dt><dd>Mumbai</dd></div>        </dl>
       </div>
     </div>
-    <ul class="figs">      <li><b>11</b><span>builds shipped in 2026</span></li>      <li><b>2</b><span>hackathon prizes, solo</span></li>      <li><b>5</b><span>certifications</span></li>      <li><b>3+</b><span>years on Python</span></li>    </ul>
+    <ul class="figs">      <li><b>12</b><span>builds shipped in 2026</span></li>      <li><b>2</b><span>hackathon prizes, solo</span></li>      <li><b>5</b><span>certifications</span></li>      <li><b>3+</b><span>years on Python</span></li>    </ul>
   </div>
 </section><section class="section" id="stack" aria-labelledby="stack-title">
   <div class="wrap">
@@ -1726,6 +1731,13 @@ html:not(.js) .nav {
 
     <div class="log-grid">
       <ol class="log">        <li class="log-row">
+          <p class="log-date">Nov 2026</p>
+          <div class="log-body">
+            <h3 class="log-name">Holdfast <span class="chip chip-ink">Rank 49 of 519</span></h3>
+            <p class="log-ctx">Agentware 2026 · Hackathon Raptors · solo</p>
+            <p class="log-detail">An agent that turns a scheduling email into a private calendar hold and a reply, unattended, built in 72 hours. It checks the calendar, places one hold and reads it back before confirming; when a save times out it finds the booking it already made instead of booking twice, and it won't confirm a hold the calendar only claims to have saved. A kill switch cancels the write in flight, and every run leaves a hash-chained audit trail that replays exactly. It runs against a local mail and calendar sandbox. A finalist, 49th of 519 entries.</p>
+            <p class="log-tech">Python · Amazon Bedrock · FastAPI · SQLite</p>            <p class="log-links"><a class="text-link" href="https://youtu.be/7frzYusETkQ" target="_blank" rel="noopener">Demo video <span class="arr" aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/aryangorde6/holdfast" target="_blank" rel="noopener">Source <span class="arr" aria-hidden="true">↗</span></a>            </p>          </div>
+        </li>        <li class="log-row">
           <p class="log-date">Nov 2026</p>
           <div class="log-body">
             <h3 class="log-name">Fade Line <span class="chip chip-ink">Rank 7 of 275+</span></h3>
@@ -1845,7 +1857,7 @@ html:not(.js) .nav {
       <a href="https://www.linkedin.com/in/aryan-gorde-6b660a264/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="/Aryan_Gorde_Resume.pdf">Résumé</a>
     </p>
-    <p class="colophon">Set in Big Shoulders Display, Newsreader and Anek Devanagari, all self-hosted. Built by a small Python script (Jinja2 templates, content as Python data, a Pillow image pipeline) into static pages that make no third-party requests. This page’s HTML, with its styles and scripts inside, is 100 KB. It sets no cookies.</p>
+    <p class="colophon">Set in Big Shoulders Display, Newsreader and Anek Devanagari, all self-hosted. Built by a small Python script (Jinja2 templates, content as Python data, a Pillow image pipeline) into static pages that make no third-party requests. This page’s HTML, with its styles and scripts inside, is 102 KB. It sets no cookies.</p>
     <p class="foot-copy">© 2026 Aryan Gorde · Mumbai, India</p>
   </div>
 </footer>

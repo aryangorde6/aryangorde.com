@@ -92,7 +92,7 @@ ABOUT = {
     ],
     "spec": [
         ("Studying",  "B.Tech, Computer Engineering, SPIT (2027)"),
-        ("Latest",    "Fade Line, Nov 2026"),
+        ("Latest",    "Holdfast, Nov 2026"),
         ("Learning",  "Distributed systems"),
         ("Based in",  "Mumbai"),
     ],
@@ -101,7 +101,7 @@ ABOUT = {
 # Figures on the about spread. build.py fails if a figure with a `check` key
 # drifts from what it counts.
 FIGURES = [
-    {"value": 11, "suffix": "", "label": "builds shipped in 2026", "check": "changelog_2026"},
+    {"value": 12, "suffix": "", "label": "builds shipped in 2026", "check": "changelog_2026"},
     {"value": 2, "suffix": "",  "label": "hackathon prizes, solo", "check": "results"},
     {"value": 5, "suffix": "",  "label": "certifications",          "check": "certifications"},
     {"value": 3, "suffix": "+", "label": "years on Python"},
@@ -241,6 +241,9 @@ UPSTREAM = [
 # Every other hackathon entered in 2026, newest first. Outcome says only what is
 # known: "Submitted" means submitted, nothing more is claimed.
 ENTRIES = [
+    {"when": "Nov 2026", "event": "Agentware 2026", "organizer": "Hackathon Raptors",
+     "build": "Holdfast", "what": "books interview holds from email and recovers a save that timed out",
+     "outcome": "Finalist · 49th of 519"},
     {"when": "Nov 2026", "event": "Configure 2026", "organizer": "Zeliot × Bosch MPS",
      "build": "Fade Line", "what": "brake-heat warnings for trucks coming down a ghat",
      "outcome": "7th of 275+"},
@@ -585,6 +588,19 @@ FEATURES = [
 # `href` (optional) links to the build's feature page or its prize.
 
 CHANGELOG = [
+    {"period": "Nov 2026", "name": "Holdfast",
+     "context": "Agentware 2026 · Hackathon Raptors · solo", "prize": "Rank 49 of 519",
+     "detail": "An agent that turns a scheduling email into a private calendar hold and a reply, "
+               "unattended, built in 72 hours. It checks the calendar, places one hold and reads "
+               "it back before confirming; when a save times out it finds the booking it already "
+               "made instead of booking twice, and it won't confirm a hold the calendar only "
+               "claims to have saved. A kill switch cancels the write in flight, and every run "
+               "leaves a hash-chained audit trail that replays exactly. It runs against a local "
+               "mail and calendar sandbox. A finalist, 49th of 519 entries.",
+     "tech": ["Python", "Amazon Bedrock", "FastAPI", "SQLite"],
+     "links": [{"label": "Demo video", "href": "https://youtu.be/7frzYusETkQ"},
+               {"label": "Source", "href": "https://github.com/aryangorde6/holdfast"}]},
+
     {"period": "Nov 2026", "name": "Fade Line",
      "context": "Configure 2026 · Zeliot × Bosch MPS · solo", "prize": "Rank 7 of 275+",
      "detail": "A live brake-heat budget for heavy trucks coming down a ghat, built in 48 hours. "
